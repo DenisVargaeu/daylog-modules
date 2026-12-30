@@ -11,15 +11,32 @@ Every `.dlmod` file is plain UTF-8 JSON (strictly **zero executable code** and *
 
 ---
 
-## Official Modules
+## Official Modules (22 Packs · EN / SK / DE)
 
-| Module | File | Contents | Direct Download |
+| Module | ID | Contents | Direct Download |
 | --- | --- | --- | --- |
-| **Slovak & Central European Kitchen** | `daylog.slovak-kitchen` | 18 foods · 2 caffeine drinks · 2 tags | [Download `.dlmod`](https://raw.githubusercontent.com/DenisVargaeu/daylog-modules/main/modules/slovak-kitchen.dlmod) |
+| **Asian Kitchen & Street Food** | `daylog.asian-street-food` | 14 foods · 2 caffeine | [Download `.dlmod`](https://raw.githubusercontent.com/DenisVargaeu/daylog-modules/main/modules/asian-street-food.dlmod) |
+| **Ball & Team Sports** | `daylog.ball-team-sports` | 12 sports · 1 habits · 2 tags | [Download `.dlmod`](https://raw.githubusercontent.com/DenisVargaeu/daylog-modules/main/modules/ball-team-sports.dlmod) |
+| **Breakfast & Bakery Classics** | `daylog.breakfast-bakery` | 12 foods · 1 habits · 1 tags | [Download `.dlmod`](https://raw.githubusercontent.com/DenisVargaeu/daylog-modules/main/modules/breakfast-bakery.dlmod) |
+| **Cycling & Endurance Pack** | `daylog.cycling-endurance` | 3 foods · 8 sports · 2 tags | [Download `.dlmod`](https://raw.githubusercontent.com/DenisVargaeu/daylog-modules/main/modules/cycling-endurance.dlmod) |
+| **Dance, Skating & Creative Arts** | `daylog.dance-creative-movement` | 10 sports · 2 habits · 3 tags | [Download `.dlmod`](https://raw.githubusercontent.com/DenisVargaeu/daylog-modules/main/modules/dance-creative-movement.dlmod) |
+| **Energy Drinks, Mate & Iced Drinks** | `daylog.energy-drinks-sodas` | 12 caffeine · 1 tags | [Download `.dlmod`](https://raw.githubusercontent.com/DenisVargaeu/daylog-modules/main/modules/energy-drinks-sodas.dlmod) |
+| **Takeaway & Street Classics** | `daylog.fast-food-takeaway` | 12 foods · 1 tags | [Download `.dlmod`](https://raw.githubusercontent.com/DenisVargaeu/daylog-modules/main/modules/fast-food-takeaway.dlmod) |
+| **German & Austrian Classics** | `daylog.german-austrian-kitchen` | 11 foods · 2 caffeine · 1 tags | [Download `.dlmod`](https://raw.githubusercontent.com/DenisVargaeu/daylog-modules/main/modules/german-austrian-kitchen.dlmod) |
+| **Gym, Martial Arts & Recovery** | `daylog.gym-combat-recovery` | 7 foods · 10 sports · 3 habits · 4 tags | [Download `.dlmod`](https://raw.githubusercontent.com/DenisVargaeu/daylog-modules/main/modules/gym-combat-recovery.dlmod) |
+| **Italian & Mediterranean Cuisine** | `daylog.italian-mediterranean` | 14 foods · 1 caffeine · 1 tags | [Download `.dlmod`](https://raw.githubusercontent.com/DenisVargaeu/daylog-modules/main/modules/italian-mediterranean.dlmod) |
+| **Mindfulness, Yoga & Mobility** | `daylog.mindful-yoga-mobility` | 5 sports · 5 habits · 4 tags | [Download `.dlmod`](https://raw.githubusercontent.com/DenisVargaeu/daylog-modules/main/modules/mindful-yoga-mobility.dlmod) |
+| **Home, Garden & Everyday Movement** | `daylog.outdoor-home-lifestyle` | 8 sports · 4 habits · 4 tags | [Download `.dlmod`](https://raw.githubusercontent.com/DenisVargaeu/daylog-modules/main/modules/outdoor-home-lifestyle.dlmod) |
+| **Plant-Based & Vegan Pantry** | `daylog.plant-based-vegan` | 12 foods · 2 habits · 1 tags | [Download `.dlmod`](https://raw.githubusercontent.com/DenisVargaeu/daylog-modules/main/modules/plant-based-vegan.dlmod) |
+| **Remote Work & Tech Maker** | `daylog.remote-work-developer` | 4 habits · 3 caffeine · 5 tags | [Download `.dlmod`](https://raw.githubusercontent.com/DenisVargaeu/daylog-modules/main/modules/remote-work-developer.dlmod) |
+| **Better Sleep & Evening Routine** | `daylog.sleep-winddown` | 6 habits · 6 tags | [Download `.dlmod`](https://raw.githubusercontent.com/DenisVargaeu/daylog-modules/main/modules/sleep-winddown.dlmod) |
+| **Slovak & Central European Kitchen** | `daylog.slovak-kitchen` | 18 foods · 2 caffeine · 2 tags | [Download `.dlmod`](https://raw.githubusercontent.com/DenisVargaeu/daylog-modules/main/modules/slovak-kitchen.dlmod) |
+| **Fruits, Nuts & Light Snacks** | `daylog.snacks-fruits-nuts` | 16 foods | [Download `.dlmod`](https://raw.githubusercontent.com/DenisVargaeu/daylog-modules/main/modules/snacks-fruits-nuts.dlmod) |
+| **Specialty Coffee & Tea Bar** | `daylog.specialty-coffee-tea` | 4 foods · 1 habits · 12 caffeine · 2 tags | [Download `.dlmod`](https://raw.githubusercontent.com/DenisVargaeu/daylog-modules/main/modules/specialty-coffee-tea.dlmod) |
+| **Student & Deep Focus Pack** | `daylog.student-deep-focus` | 4 foods · 5 habits · 2 caffeine · 6 tags | [Download `.dlmod`](https://raw.githubusercontent.com/DenisVargaeu/daylog-modules/main/modules/student-deep-focus.dlmod) |
+| **Summer & Water Sports** | `daylog.summer-water-sports` | 12 sports · 2 habits · 2 tags | [Download `.dlmod`](https://raw.githubusercontent.com/DenisVargaeu/daylog-modules/main/modules/summer-water-sports.dlmod) |
+| **Travel, Flights & Road Trips** | `daylog.travel-roadtrip` | 3 foods · 2 sports · 2 habits · 1 caffeine · 5 tags | [Download `.dlmod`](https://raw.githubusercontent.com/DenisVargaeu/daylog-modules/main/modules/travel-roadtrip.dlmod) |
 | **Winter & Mountain Sports** | `daylog.winter-mountain-sports` | 12 sports · 2 habits · 3 tags | [Download `.dlmod`](https://raw.githubusercontent.com/DenisVargaeu/daylog-modules/main/modules/winter-mountain-sports.dlmod) |
-| **Specialty Coffee & Tea Bar** | `daylog.specialty-coffee-tea` | 12 caffeine drinks · 4 foods · 1 habit · 2 tags | [Download `.dlmod`](https://raw.githubusercontent.com/DenisVargaeu/daylog-modules/main/modules/specialty-coffee-tea.dlmod) |
-| **Gym, Martial Arts & Recovery** | `daylog.gym-combat-recovery` | 10 sports · 7 foods · 3 habits · 4 tags | [Download `.dlmod`](https://raw.githubusercontent.com/DenisVargaeu/daylog-modules/main/modules/gym-combat-recovery.dlmod) |
-| **Student & Deep Focus Pack** | `daylog.student-deep-focus` | 5 habits · 6 tags · 4 foods · 2 caffeine drinks | [Download `.dlmod`](https://raw.githubusercontent.com/DenisVargaeu/daylog-modules/main/modules/student-deep-focus.dlmod) |
 
 You can also browse and download these packs on the **[Official Web `.dlmod` Library](https://denisvarga.eu/daylog/modules.html)** or read the machine-readable [`registry.json`](registry.json).
 

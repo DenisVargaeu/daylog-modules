@@ -5,6 +5,258 @@
   "webLibrary": "https://denisvarga.eu/daylog/modules.html",
   "modules": [
     {
+      "id": "daylog.asian-street-food",
+      "file": "modules/asian-street-food.dlmod",
+      "downloadUrl": "https://raw.githubusercontent.com/DenisVargaeu/daylog-modules/main/modules/asian-street-food.dlmod",
+      "sha256": "cdf16a07e64bc258d97b600b9bb5d23477f0e18337256ef100b2882234195317",
+      "sizeBytes": 6390,
+      "version": "1.0.0",
+      "author": "Daylog Official (Denis Varga)",
+      "name": {
+        "en": "Asian Kitchen & Street Food",
+        "sk": "Ázijská kuchyňa a street food",
+        "de": "Asiatische Küche & Streetfood"
+      },
+      "description": {
+        "en": "Popular Japanese, Vietnamese, Thai, and Korean dishes with rough estimates, plus Asian teas.",
+        "sk": "Obľúbené japonské, vietnamské, thajské a kórejské jedlá s orientačnými hodnotami a ázijskými čajmi.",
+        "de": "Beliebte japanische, vietnamesische, thailändische und koreanische Gerichte mit groben Schätzwerten sowie asiatischen Tees."
+      },
+      "tags": [
+        "official",
+        "food",
+        "asian"
+      ],
+      "counts": {
+        "foods": 14,
+        "sports": 0,
+        "habits": 0,
+        "caffeineDrinks": 2,
+        "dayTags": 0
+      }
+    },
+    {
+      "id": "daylog.ball-team-sports",
+      "file": "modules/ball-team-sports.dlmod",
+      "downloadUrl": "https://raw.githubusercontent.com/DenisVargaeu/daylog-modules/main/modules/ball-team-sports.dlmod",
+      "sha256": "4486e8d71f3b1e528e42521aa64b7213ca54bae9679598e5976173b1ed82e568",
+      "sizeBytes": 4220,
+      "version": "1.0.0",
+      "author": "Daylog Official (Denis Varga)",
+      "name": {
+        "en": "Ball & Team Sports",
+        "sk": "Loptové a tímové športy",
+        "de": "Ball- & Mannschaftssport"
+      },
+      "description": {
+        "en": "12 popular court, field, and racket sports with rough kcal/min estimates and match-day tags.",
+        "sk": "12 obľúbených loptových, tímových a raketových športov s orientačným výdajom a tagmi na zápasy.",
+        "de": "12 beliebte Ball-, Team- und Rückschlagsportarten mit groben kcal/min-Werten und Spieltags-Tags."
+      },
+      "tags": [
+        "official",
+        "sports",
+        "team"
+      ],
+      "counts": {
+        "foods": 0,
+        "sports": 12,
+        "habits": 1,
+        "caffeineDrinks": 0,
+        "dayTags": 2
+      }
+    },
+    {
+      "id": "daylog.breakfast-bakery",
+      "file": "modules/breakfast-bakery.dlmod",
+      "downloadUrl": "https://raw.githubusercontent.com/DenisVargaeu/daylog-modules/main/modules/breakfast-bakery.dlmod",
+      "sha256": "63a1ce950ae2bc9835d8e72b01129e3d95da4ab11127fbb2701f3edab7932d79",
+      "sizeBytes": 5638,
+      "version": "1.0.0",
+      "author": "Daylog Official (Denis Varga)",
+      "name": {
+        "en": "Breakfast & Bakery Classics",
+        "sk": "Raňajky a pekáreň",
+        "de": "Frühstück & Bäckerei"
+      },
+      "description": {
+        "en": "Morning favorites, eggs, pancakes, waffles, bagels, and fresh bakery items with rough estimates.",
+        "sk": "Obľúbené raňajky, lievance, vafle, bagel a čerstvé pečivo z pekárne s orientačnými kalóriami.",
+        "de": "Frühstücksklassiker, Pfannkuchen, Waffeln, Bagels und frische Backwaren mit groben Schätzwerten."
+      },
+      "tags": [
+        "official",
+        "food",
+        "breakfast",
+        "bakery"
+      ],
+      "counts": {
+        "foods": 12,
+        "sports": 0,
+        "habits": 1,
+        "caffeineDrinks": 0,
+        "dayTags": 1
+      }
+    },
+    {
+      "id": "daylog.cycling-endurance",
+      "file": "modules/cycling-endurance.dlmod",
+      "downloadUrl": "https://raw.githubusercontent.com/DenisVargaeu/daylog-modules/main/modules/cycling-endurance.dlmod",
+      "sha256": "2ecea0348d6fd53c699e15691f951cd39bcb799b9fb1897d706e1fd53ea36f4f",
+      "sizeBytes": 4555,
+      "version": "1.0.0",
+      "author": "Daylog Official (Denis Varga)",
+      "name": {
+        "en": "Cycling & Endurance Pack",
+        "sk": "Cyklistika a vytrvalosť",
+        "de": "Radsport & Ausdauer"
+      },
+      "description": {
+        "en": "Road, gravel, MTB, indoor cycling, and endurance running sessions plus fueling snacks and race tags.",
+        "sk": "Cestná, gravel, MTB a halová cyklistika, vytrvalostný beh, energia na cestu a vytrvalostné tagy.",
+        "de": "Rennrad, Gravel, MTB, Indoor-Cycling und Ausdauerlauf sowie Energie-Snacks und Ausdauer-Tags."
+      },
+      "tags": [
+        "official",
+        "sports",
+        "cycling",
+        "endurance"
+      ],
+      "counts": {
+        "foods": 3,
+        "sports": 8,
+        "habits": 0,
+        "caffeineDrinks": 0,
+        "dayTags": 2
+      }
+    },
+    {
+      "id": "daylog.dance-creative-movement",
+      "file": "modules/dance-creative-movement.dlmod",
+      "downloadUrl": "https://raw.githubusercontent.com/DenisVargaeu/daylog-modules/main/modules/dance-creative-movement.dlmod",
+      "sha256": "69f8c1b4b40fa68ad6ddd669975a2379731d87efacdc2327a61b55e8f9cce266",
+      "sizeBytes": 4342,
+      "version": "1.0.0",
+      "author": "Daylog Official (Denis Varga)",
+      "name": {
+        "en": "Dance, Skating & Creative Arts",
+        "sk": "Tanec, skate a kreatívny pohyb",
+        "de": "Tanz, Skating & Kreativität"
+      },
+      "description": {
+        "en": "10 expressive movement & urban wheel sports plus creative habits and cultural day tags.",
+        "sk": "10 tanečných a kolieskových športov, kreatívne návyky a kultúrne tagy dňa.",
+        "de": "10 Tanz- und Rollsportarten sowie kreative Gewohnheiten und Kultur-Tags."
+      },
+      "tags": [
+        "official",
+        "sports",
+        "dance",
+        "creative"
+      ],
+      "counts": {
+        "foods": 0,
+        "sports": 10,
+        "habits": 2,
+        "caffeineDrinks": 0,
+        "dayTags": 3
+      }
+    },
+    {
+      "id": "daylog.energy-drinks-sodas",
+      "file": "modules/energy-drinks-sodas.dlmod",
+      "downloadUrl": "https://raw.githubusercontent.com/DenisVargaeu/daylog-modules/main/modules/energy-drinks-sodas.dlmod",
+      "sha256": "9feb6ee32faf68070a50b663cf11dd885399916cfadc21f911f933a9d8d9b7d4",
+      "sizeBytes": 4108,
+      "version": "1.0.0",
+      "author": "Daylog Official (Denis Varga)",
+      "name": {
+        "en": "Energy Drinks, Mate & Iced Drinks",
+        "sk": "Energetické nápoje, maté a ľadové nápoje",
+        "de": "Energy-Drinks, Mate & Eistees"
+      },
+      "description": {
+        "en": "12 popular canned energy drinks, mate sodas, pre-workouts, and iced teas with approximate mg caffeine.",
+        "sk": "12 populárnych energetických nápojov, maté limonád, pre-workoutov a ľadových čajov s orientačným kofeínom (mg).",
+        "de": "12 beliebte Energy-Drinks, Mate-Limonaden, Pre-Workouts und Eistees mit ungefähren Koffeinwerten (mg)."
+      },
+      "tags": [
+        "official",
+        "caffeine",
+        "drinks"
+      ],
+      "counts": {
+        "foods": 0,
+        "sports": 0,
+        "habits": 0,
+        "caffeineDrinks": 12,
+        "dayTags": 1
+      }
+    },
+    {
+      "id": "daylog.fast-food-takeaway",
+      "file": "modules/fast-food-takeaway.dlmod",
+      "downloadUrl": "https://raw.githubusercontent.com/DenisVargaeu/daylog-modules/main/modules/fast-food-takeaway.dlmod",
+      "sha256": "0cd4a7a5e2fa18ab27ef6b341412bf65898ee7bb2e90f4cea78b218ae98a48e5",
+      "sizeBytes": 5471,
+      "version": "1.0.0",
+      "author": "Daylog Official (Denis Varga)",
+      "name": {
+        "en": "Takeaway & Street Classics",
+        "sk": "Street food a jedlo so sebou",
+        "de": "Takeaway & Streetfood"
+      },
+      "description": {
+        "en": "Neutral rough estimates for everyday takeaway meals like burgers, kebab, wraps, fries, and tacos.",
+        "sk": "Neutrálne orientačné hodnoty pre bežný street food ako burger, kebab, wrap, hranolky a tacos.",
+        "de": "Neutrale grobe Schätzwerte für alltägliches Takeaway wie Burger, Döner, Wraps, Pommes und Tacos."
+      },
+      "tags": [
+        "official",
+        "food",
+        "takeaway"
+      ],
+      "counts": {
+        "foods": 12,
+        "sports": 0,
+        "habits": 0,
+        "caffeineDrinks": 0,
+        "dayTags": 1
+      }
+    },
+    {
+      "id": "daylog.german-austrian-kitchen",
+      "file": "modules/german-austrian-kitchen.dlmod",
+      "downloadUrl": "https://raw.githubusercontent.com/DenisVargaeu/daylog-modules/main/modules/german-austrian-kitchen.dlmod",
+      "sha256": "61a3398d1d4b452cf84489ff3e42d0b3559212823c2a3b14293e3b7a9995fa4b",
+      "sizeBytes": 5597,
+      "version": "1.0.0",
+      "author": "Daylog Official (Denis Varga)",
+      "name": {
+        "en": "German & Austrian Classics",
+        "sk": "Nemecká a rakúska kuchyňa",
+        "de": "Deutsche & österreichische Küche"
+      },
+      "description": {
+        "en": "Classic DACH region meals, pastries, and café favorites with rough per-serving estimates.",
+        "sk": "Klasické nemecké a rakúske jedlá, múčniky a viedenské kaviarenské špeciality.",
+        "de": "Klassische Gerichte aus Deutschland und Österreich, Mehlspeisen und Wiener Kaffeehaus-Klassiker."
+      },
+      "tags": [
+        "official",
+        "food",
+        "german",
+        "austrian"
+      ],
+      "counts": {
+        "foods": 11,
+        "sports": 0,
+        "habits": 0,
+        "caffeineDrinks": 2,
+        "dayTags": 1
+      }
+    },
+    {
       "id": "daylog.gym-combat-recovery",
       "file": "modules/gym-combat-recovery.dlmod",
       "downloadUrl": "https://raw.githubusercontent.com/DenisVargaeu/daylog-modules/main/modules/gym-combat-recovery.dlmod",
@@ -37,6 +289,200 @@
       }
     },
     {
+      "id": "daylog.italian-mediterranean",
+      "file": "modules/italian-mediterranean.dlmod",
+      "downloadUrl": "https://raw.githubusercontent.com/DenisVargaeu/daylog-modules/main/modules/italian-mediterranean.dlmod",
+      "sha256": "858b5214e7517448fbce84c5991c4291f1e5769c41ac963d558005201966e51b",
+      "sizeBytes": 6370,
+      "version": "1.0.0",
+      "author": "Daylog Official (Denis Varga)",
+      "name": {
+        "en": "Italian & Mediterranean Cuisine",
+        "sk": "Talianska a stredomorská kuchyňa",
+        "de": "Italienische & mediterrane Küche"
+      },
+      "description": {
+        "en": "Classic Italian pasta, pizza, risotto, and Mediterranean plates with rough per-serving estimates and trilingual aliases.",
+        "sk": "Klasické talianske cestoviny, pizza, rizoto a stredomorské jedlá s orientačnými kalóriami a trojjazyčnými aliasmi.",
+        "de": "Klassische italienische Pasta, Pizza, Risotto und mediterrane Gerichte mit groben Kalorienschätzungen."
+      },
+      "tags": [
+        "official",
+        "food",
+        "italian",
+        "mediterranean"
+      ],
+      "counts": {
+        "foods": 14,
+        "sports": 0,
+        "habits": 0,
+        "caffeineDrinks": 1,
+        "dayTags": 1
+      }
+    },
+    {
+      "id": "daylog.mindful-yoga-mobility",
+      "file": "modules/mindful-yoga-mobility.dlmod",
+      "downloadUrl": "https://raw.githubusercontent.com/DenisVargaeu/daylog-modules/main/modules/mindful-yoga-mobility.dlmod",
+      "sha256": "6b7fcb827d89f7b7aa65ba90a67bc719151c2ec55fa0afa660477811184afb64",
+      "sizeBytes": 3826,
+      "version": "1.0.0",
+      "author": "Daylog Official (Denis Varga)",
+      "name": {
+        "en": "Mindfulness, Yoga & Mobility",
+        "sk": "Všímavosť, joga a mobilita",
+        "de": "Achtsamkeit, Yoga & Mobilität"
+      },
+      "description": {
+        "en": "Gentle movement styles, breathwork, calm daily habits, and reflective mood tags.",
+        "sk": "Jemné pohybové cvičenia, dychové techniky, pokojné denné návyky a všímavé tagy.",
+        "de": "Sanfte Bewegungsformen, Atemübungen, ruhige Alltagsgewohnheiten und achtsame Tags."
+      },
+      "tags": [
+        "official",
+        "habits",
+        "sports",
+        "mindfulness"
+      ],
+      "counts": {
+        "foods": 0,
+        "sports": 5,
+        "habits": 5,
+        "caffeineDrinks": 0,
+        "dayTags": 4
+      }
+    },
+    {
+      "id": "daylog.outdoor-home-lifestyle",
+      "file": "modules/outdoor-home-lifestyle.dlmod",
+      "downloadUrl": "https://raw.githubusercontent.com/DenisVargaeu/daylog-modules/main/modules/outdoor-home-lifestyle.dlmod",
+      "sha256": "7e9cc0c965f6c5b805bb48264bfd8297d46f84a250d0e5ebad579539be231b03",
+      "sizeBytes": 4639,
+      "version": "1.0.0",
+      "author": "Daylog Official (Denis Varga)",
+      "name": {
+        "en": "Home, Garden & Everyday Movement",
+        "sk": "Domov, záhrada a bežný pohyb",
+        "de": "Haus, Garten & Alltagsbewegung"
+      },
+      "description": {
+        "en": "Practical everyday physical activities (dog walking, gardening, chores, DIY) plus simple home habits and weather tags.",
+        "sk": "Praktické každodenné aktivity (venčenie psa, záhrada, upratovanie, kutilstvo), domáce návyky a tagy počasia.",
+        "de": "Alltägliche Bewegung (Gassi gehen, Gartenarbeit, Hausarbeit, Heimwerken) sowie Haushaltsgewohnheiten und Wetter-Tags."
+      },
+      "tags": [
+        "official",
+        "sports",
+        "habits",
+        "tags",
+        "lifestyle"
+      ],
+      "counts": {
+        "foods": 0,
+        "sports": 8,
+        "habits": 4,
+        "caffeineDrinks": 0,
+        "dayTags": 4
+      }
+    },
+    {
+      "id": "daylog.plant-based-vegan",
+      "file": "modules/plant-based-vegan.dlmod",
+      "downloadUrl": "https://raw.githubusercontent.com/DenisVargaeu/daylog-modules/main/modules/plant-based-vegan.dlmod",
+      "sha256": "ba1341c07e4119dde4da7a00f5ea7f83b4f7f3bb41f2f835fc7708fa3444f558",
+      "sizeBytes": 5892,
+      "version": "1.0.0",
+      "author": "Daylog Official (Denis Varga)",
+      "name": {
+        "en": "Plant-Based & Vegan Pantry",
+        "sk": "Rastlinná a vegánska strava",
+        "de": "Pflanzliche & vegane Küche"
+      },
+      "description": {
+        "en": "Everyday plant-based meals, legumes, tofu dishes, oat breakfasts, and gentle plant-forward habits.",
+        "sk": "Každodenné rastlinné jedlá, strukoviny, tofu, ovsené raňajky a rastlinné návyky.",
+        "de": "Alltägliche pflanzliche Gerichte, Hülsenfrüchte, Tofu, Haferfrühstück und pflanzenbasierte Gewohnheiten."
+      },
+      "tags": [
+        "official",
+        "food",
+        "vegan",
+        "plant-based"
+      ],
+      "counts": {
+        "foods": 12,
+        "sports": 0,
+        "habits": 2,
+        "caffeineDrinks": 0,
+        "dayTags": 1
+      }
+    },
+    {
+      "id": "daylog.remote-work-developer",
+      "file": "modules/remote-work-developer.dlmod",
+      "downloadUrl": "https://raw.githubusercontent.com/DenisVargaeu/daylog-modules/main/modules/remote-work-developer.dlmod",
+      "sha256": "41b2f93abfbb6969639c6f2d5b0086ba3e7af998f474f705394ef390e3e7cc20",
+      "sizeBytes": 3518,
+      "version": "1.0.0",
+      "author": "Daylog Official (Denis Varga)",
+      "name": {
+        "en": "Remote Work & Tech Maker",
+        "sk": "Home office a IT tvorcovia",
+        "de": "Homeoffice & Tech-Maker"
+      },
+      "description": {
+        "en": "Desk-friendly health habits, coder beverages, and workday context tags for remote workers and developers.",
+        "sk": "Zdravé návyky k počítaču, obľúbené nápoje programátorov a pracovné tagy pre home office.",
+        "de": "Gesunde Gewohnheiten am Schreibtisch, Entwickler-Getränke und Arbeitstags-Tags fürs Homeoffice."
+      },
+      "tags": [
+        "official",
+        "habits",
+        "tags",
+        "caffeine",
+        "work"
+      ],
+      "counts": {
+        "foods": 0,
+        "sports": 0,
+        "habits": 4,
+        "caffeineDrinks": 3,
+        "dayTags": 5
+      }
+    },
+    {
+      "id": "daylog.sleep-winddown",
+      "file": "modules/sleep-winddown.dlmod",
+      "downloadUrl": "https://raw.githubusercontent.com/DenisVargaeu/daylog-modules/main/modules/sleep-winddown.dlmod",
+      "sha256": "1e725ee531b863151668a44da03ec0d9155cbf892d95c6ef9fcbade9ac19f86c",
+      "sizeBytes": 3305,
+      "version": "1.0.0",
+      "author": "Daylog Official (Denis Varga)",
+      "name": {
+        "en": "Better Sleep & Evening Routine",
+        "sk": "Lepší spánok a večerná rutina",
+        "de": "Besserer Schlaf & Abendroutine"
+      },
+      "description": {
+        "en": "Calm sleep hygiene habits and neutral sleep-context tags to spot what helps you wake up rested.",
+        "sk": "Pokojné návyky spánkovej hygieny a neutrálne tagy na sledovanie toho, čo ti zlepšuje spánok.",
+        "de": "Ruhige Schlafhygiene-Gewohnheiten und neutrale Schlaf-Tags, um Erholung besser zu verstehen."
+      },
+      "tags": [
+        "official",
+        "habits",
+        "tags",
+        "sleep"
+      ],
+      "counts": {
+        "foods": 0,
+        "sports": 0,
+        "habits": 6,
+        "caffeineDrinks": 0,
+        "dayTags": 6
+      }
+    },
+    {
       "id": "daylog.slovak-kitchen",
       "file": "modules/slovak-kitchen.dlmod",
       "downloadUrl": "https://raw.githubusercontent.com/DenisVargaeu/daylog-modules/main/modules/slovak-kitchen.dlmod",
@@ -66,6 +512,38 @@
         "habits": 0,
         "caffeineDrinks": 2,
         "dayTags": 2
+      }
+    },
+    {
+      "id": "daylog.snacks-fruits-nuts",
+      "file": "modules/snacks-fruits-nuts.dlmod",
+      "downloadUrl": "https://raw.githubusercontent.com/DenisVargaeu/daylog-modules/main/modules/snacks-fruits-nuts.dlmod",
+      "sha256": "9c386e51dd1cd38b064056877feaa225c7bfd47d4a7b21d57a721060f7dfc132",
+      "sizeBytes": 6496,
+      "version": "1.0.0",
+      "author": "Daylog Official (Denis Varga)",
+      "name": {
+        "en": "Fruits, Nuts & Light Snacks",
+        "sk": "Ovocie, orechy a ľahké snacky",
+        "de": "Obst, Nüsse & leichte Snacks"
+      },
+      "description": {
+        "en": "16 fresh fruits, nuts, seeds, and simple everyday snacks with rough portion estimates.",
+        "sk": "16 druhov čerstvého ovocia, orechov, semienok a jednoduchých každodenných snackov.",
+        "de": "16 frische Obstsorten, Nüsse, Kerne und einfache Snacks für zwischendurch."
+      },
+      "tags": [
+        "official",
+        "food",
+        "fruit",
+        "snacks"
+      ],
+      "counts": {
+        "foods": 16,
+        "sports": 0,
+        "habits": 0,
+        "caffeineDrinks": 0,
+        "dayTags": 0
       }
     },
     {
@@ -130,6 +608,70 @@
         "habits": 5,
         "caffeineDrinks": 2,
         "dayTags": 6
+      }
+    },
+    {
+      "id": "daylog.summer-water-sports",
+      "file": "modules/summer-water-sports.dlmod",
+      "downloadUrl": "https://raw.githubusercontent.com/DenisVargaeu/daylog-modules/main/modules/summer-water-sports.dlmod",
+      "sha256": "3e0ebc1f95fc5f3ca67417479d5296d7059dc5cf04514d13047291457de3af74",
+      "sizeBytes": 4673,
+      "version": "1.0.0",
+      "author": "Daylog Official (Denis Varga)",
+      "name": {
+        "en": "Summer & Water Sports",
+        "sk": "Letné a vodné športy",
+        "de": "Sommer- & Wassersport"
+      },
+      "description": {
+        "en": "12 lake, pool, river, and ocean activities with rough burn rates, summer hydration habits, and outdoor tags.",
+        "sk": "12 vodných a letných aktivít s orientačným výdajom, letnými návykmi hydratácie a tagmi.",
+        "de": "12 Wasser- und Sommeraktivitäten mit groben Verbrauchswerten, Sommer-Gewohnheiten und Outdoor-Tags."
+      },
+      "tags": [
+        "official",
+        "sports",
+        "water",
+        "summer"
+      ],
+      "counts": {
+        "foods": 0,
+        "sports": 12,
+        "habits": 2,
+        "caffeineDrinks": 0,
+        "dayTags": 2
+      }
+    },
+    {
+      "id": "daylog.travel-roadtrip",
+      "file": "modules/travel-roadtrip.dlmod",
+      "downloadUrl": "https://raw.githubusercontent.com/DenisVargaeu/daylog-modules/main/modules/travel-roadtrip.dlmod",
+      "sha256": "53ac9649b2d6869f2e2abe239b3313db3f43c51122e63d6dcd56975a8cb45876",
+      "sizeBytes": 4326,
+      "version": "1.0.0",
+      "author": "Daylog Official (Denis Varga)",
+      "name": {
+        "en": "Travel, Flights & Road Trips",
+        "sk": "Cestovanie, lety a výlety",
+        "de": "Reisen, Flüge & Roadtrips"
+      },
+      "description": {
+        "en": "On-the-go walking activities, travel snacks, hydration habits, and trip tags for days away from home.",
+        "sk": "Pohyb na cestách, cestovné snacky, návyky na cestu a tagy pre dni mimo domova.",
+        "de": "Bewegung unterwegs, Reisesnacks, Reisegewohnheiten und Tags für Tage fern von zu Hause."
+      },
+      "tags": [
+        "official",
+        "tags",
+        "foods",
+        "travel"
+      ],
+      "counts": {
+        "foods": 3,
+        "sports": 2,
+        "habits": 2,
+        "caffeineDrinks": 1,
+        "dayTags": 5
       }
     },
     {
