@@ -1,0 +1,168 @@
+{
+  "format": "daylog.module.registry",
+  "schemaVersion": 1,
+  "repository": "https://github.com/DenisVargaeu/daylog-modules",
+  "webLibrary": "https://denisvarga.eu/daylog/modules.html",
+  "modules": [
+    {
+      "id": "daylog.gym-combat-recovery",
+      "file": "modules/gym-combat-recovery.dlmod",
+      "downloadUrl": "https://raw.githubusercontent.com/DenisVargaeu/daylog-modules/main/modules/gym-combat-recovery.dlmod",
+      "sha256": "2bc3452c6ab45844673f0a42fc1a2132aa258153a87b414b10f426216115531f",
+      "sizeBytes": 6810,
+      "version": "1.0.0",
+      "author": "Daylog Official (Denis Varga)",
+      "name": {
+        "en": "Gym, Martial Arts & Recovery",
+        "sk": "Posilka, bojové športy a regenerácia",
+        "de": "Fitness, Kampfsport & Regeneration"
+      },
+      "description": {
+        "en": "10 gym, combat, and racket sports, high-protein everyday foods, recovery habits, and training day tags.",
+        "sk": "10 posilňovacích, bojových a raketových športov, proteínové jedlá, regeneračné návyky a tréningové tagy.",
+        "de": "10 Fitness-, Kampf- und Rückschlagsportarten, proteinreiche Speisen, Regenerationsgewohnheiten und Trainingstags."
+      },
+      "tags": [
+        "official",
+        "fitness",
+        "sports",
+        "recovery"
+      ],
+      "counts": {
+        "foods": 7,
+        "sports": 10,
+        "habits": 3,
+        "caffeineDrinks": 0,
+        "dayTags": 4
+      }
+    },
+    {
+      "id": "daylog.slovak-kitchen",
+      "file": "modules/slovak-kitchen.dlmod",
+      "downloadUrl": "https://raw.githubusercontent.com/DenisVargaeu/daylog-modules/main/modules/slovak-kitchen.dlmod",
+      "sha256": "7e205dc1dfcf28ef648d958eb77b77393cb602c7b3b62d3810ca49472d991c5f",
+      "sizeBytes": 8763,
+      "version": "1.0.0",
+      "author": "Daylog Official (Denis Varga)",
+      "name": {
+        "en": "Slovak & Central European Kitchen",
+        "sk": "Slovenská a stredoeurópska kuchyňa",
+        "de": "Slowakische & mitteleuropäische Küche"
+      },
+      "description": {
+        "en": "Everyday Slovak and Czech meals, soups, and pastries with rough per-serving calorie estimates and SK / EN / DE Smart Log aliases.",
+        "sk": "Tradičné slovenské a české jedlá, polievky a pečivo s orientačnými kalóriami na porciu a SK / EN / DE aliasmi pre Smart Log.",
+        "de": "Alltägliche slowakische und tschechische Gerichte, Suppen und Gebäck mit groben Kalorienschätzungen pro Portion und SK / EN / DE Smart-Log-Aliasen."
+      },
+      "tags": [
+        "official",
+        "food",
+        "slovak",
+        "central-europe"
+      ],
+      "counts": {
+        "foods": 18,
+        "sports": 0,
+        "habits": 0,
+        "caffeineDrinks": 2,
+        "dayTags": 2
+      }
+    },
+    {
+      "id": "daylog.specialty-coffee-tea",
+      "file": "modules/specialty-coffee-tea.dlmod",
+      "downloadUrl": "https://raw.githubusercontent.com/DenisVargaeu/daylog-modules/main/modules/specialty-coffee-tea.dlmod",
+      "sha256": "b0f91b46a720a67435c8005f6e43bea2f0ed1438361697d9881eb18ed23c9dcc",
+      "sizeBytes": 5224,
+      "version": "1.0.0",
+      "author": "Daylog Official (Denis Varga)",
+      "name": {
+        "en": "Specialty Coffee & Tea Bar",
+        "sk": "Výberová káva a čajovňa",
+        "de": "Spezialitätenkaffee & Teebar"
+      },
+      "description": {
+        "en": "12 specialty café beverages with approximate mg caffeine values, café pastries, and mindful caffeine habits.",
+        "sk": "12 kaviarenských a čajových nápojov s orientačným obsahom kofeínu (mg), pečivo ku káve a návyk pre pokojný spánok.",
+        "de": "12 Spezialitäten-Kaffee- und Teegetränke mit ungefähren Koffeinwerten (mg), Café-Gebäck und achtsamen Koffein-Gewohnheiten."
+      },
+      "tags": [
+        "official",
+        "caffeine",
+        "coffee",
+        "tea"
+      ],
+      "counts": {
+        "foods": 4,
+        "sports": 0,
+        "habits": 1,
+        "caffeineDrinks": 12,
+        "dayTags": 2
+      }
+    },
+    {
+      "id": "daylog.student-deep-focus",
+      "file": "modules/student-deep-focus.dlmod",
+      "downloadUrl": "https://raw.githubusercontent.com/DenisVargaeu/daylog-modules/main/modules/student-deep-focus.dlmod",
+      "sha256": "972b06b1d145eb68e1c46935e470fdd4cc9a409d9a5440865563eca5da5d8887",
+      "sizeBytes": 4787,
+      "version": "1.0.0",
+      "author": "Daylog Official (Denis Varga)",
+      "name": {
+        "en": "Student & Deep Focus Pack",
+        "sk": "Študent a hlboké sústredenie",
+        "de": "Studium & Fokus-Paket"
+      },
+      "description": {
+        "en": "Calm study & deep-work habits, academic context tags, quick desk snacks, and focus drinks tailored for students and makers.",
+        "sk": "Študijné a produktívne návyky, školské a pracovné tagy, rýchle snacky k stolu a nápoje na sústredenie.",
+        "de": "Lern- und Deep-Work-Gewohnheiten, Uni- & Fokus-Tags, schnelle Schreibtisch-Snacks und Fokus-Getränke."
+      },
+      "tags": [
+        "official",
+        "study",
+        "habits",
+        "tags"
+      ],
+      "counts": {
+        "foods": 4,
+        "sports": 0,
+        "habits": 5,
+        "caffeineDrinks": 2,
+        "dayTags": 6
+      }
+    },
+    {
+      "id": "daylog.winter-mountain-sports",
+      "file": "modules/winter-mountain-sports.dlmod",
+      "downloadUrl": "https://raw.githubusercontent.com/DenisVargaeu/daylog-modules/main/modules/winter-mountain-sports.dlmod",
+      "sha256": "b23c930be1adda8936aa9e21d30fd854d8ef25a4943c99187748dca11217584d",
+      "sizeBytes": 4528,
+      "version": "1.0.0",
+      "author": "Daylog Official (Denis Varga)",
+      "name": {
+        "en": "Winter & Mountain Sports",
+        "sk": "Zimné a horské športy",
+        "de": "Winter- & Bergsport"
+      },
+      "description": {
+        "en": "12 alpine, snow, ice, and climbing sports with rough MET-based kcal/min estimates, recovery habits, and outdoor day tags.",
+        "sk": "12 zimných, ľadových a horských športov s orientačným výdajom kcal/min, regeneračnými návykmi a horskými tagmi dňa.",
+        "de": "12 Winter-, Eis- und Bergsportarten mit groben MET-basierten kcal/min-Werten, Erholungsgewohnheiten und Outdoor-Tags."
+      },
+      "tags": [
+        "official",
+        "sports",
+        "winter",
+        "outdoor"
+      ],
+      "counts": {
+        "foods": 0,
+        "sports": 12,
+        "habits": 2,
+        "caffeineDrinks": 0,
+        "dayTags": 3
+      }
+    }
+  ]
+}
